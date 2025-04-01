@@ -1,4 +1,4 @@
-# Upravljanje višestrukim prekidima i njihovim prioritetima
+# Upravljanje višestrukim prekidima i njihovim prioritetima ([Wokwi Projekt](https://wokwi.com/projects/426839950242516993))
 
 ## Uvod
 Ovaj projekt demonstrira kako upravljati višestrukim prekidima i njihovim prioritetima na mikrokontroleru. Implementacija uključuje obradu prekida uz pomoć vanjskih tipkala, internih timera, senzora i serijske komunikacije.
