@@ -4,13 +4,13 @@
 Ovaj projekt demonstrira kako upravljati višestrukim prekidima i njihovim prioritetima na mikrokontroleru. Implementacija uključuje obradu prekida uz pomoć vanjskih tipkala, internih timera, senzora i serijske komunikacije.
 
 ## Sadržaj
-- [Komponente](https://github.com/mdobrini/RUS--Vjezbe/wiki#komponente)
-- [Spoj](https://github.com/mdobrini/RUS--Vjezbe/wiki#spoj)
-- [Funkcionalnosti](https://github.com/mdobrini/RUS--Vjezbe/wiki#funkcionalnosti)
-- [Prioriteti prekida](https://github.com/mdobrini/RUS--Vjezbe/wiki#prioriteti-prekida)
-- [Upravljanje resursima](https://github.com/mdobrini/RUS--Vjezbe/wiki#upravljanje-resursima)
-- [Demonstracija rada](https://github.com/mdobrini/RUS--Vjezbe/wiki#demonstracija-rada)
-- [Dokumentacija i testiranje](https://github.com/mdobrini/RUS--Vjezbe/wiki#dokumentacija-i-testiranje)
+- [Komponente](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#komponente)
+- [Spoj](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#spoj)
+- [Funkcionalnosti](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#funkcionalnosti)
+- [Prioriteti prekida](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#prioriteti-prekida)
+- [Upravljanje resursima](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#upravljanje-resursima)
+- [Demonstracija rada](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#demonstracija-rada)
+- [Dokumentacija i testiranje](https://github.com/mdobrini/RUS--Vjezbe/wiki/LAB1#dokumentacija-i-testiranje)
 
 ## Komponente
 Projekt koristi sljedeće komponente:
