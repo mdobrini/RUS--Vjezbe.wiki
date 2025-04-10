@@ -81,3 +81,6 @@ Sustav demonstrira kako različiti prioriteti utječu na redoslijed obrade doga�
 - **Detekcija preklapanja prekida:**
   - Korištenjem zastavice `nested_occurred` sustav bilježi kada prekid više razine preklapa prekid niže razine.
   - Ova informacija se koristi za optimizaciju obrade u glavnoj petlji (`loop()`).
+
+## Slika sklopa
+![image](https://github.com/user-attachments/assets/daba5566-dd08-4445-b6df-f56c4493a987)
